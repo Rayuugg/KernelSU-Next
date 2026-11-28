@@ -12,7 +12,7 @@ plugins {
     id("kotlin-parcelize")
 }
 
-val managerVersionCode: Int by rootProject.extra
+val managerVersionCode: Int = 33397
 val managerVersionName: String by rootProject.extra
 
 apksign {
